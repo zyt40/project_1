@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>資料集介紹</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+<body>
+    <nav class="top-nav">
+        <a href="index.html">首頁</a>
+        <a href="dataset.html">資料集介紹</a>
+        <a href="preprocessing.html">資料處理</a>
+    </nav>    
+    <!--封面-->
+    <header class="hero dataset-hero">
+        <h1>兩分類資料堆疊整合學習器</h1>
+    </header>
+
+    <!-- 封面下方說明文字 -->
+     <section class="dataset-intro">
+        <p>本次專題我們總共使用了以下八個資料集</p>
+     </section>
+
+     <!--黑色方框(外/內向 Extrovert VS. Introvert Behavior Data)-->
+     <div class="dataset-box">
+        <!--左側文字-->
+        <div class="dataset-text">
+
+            <div class="dataset-title">
+                Extrovert VS. Introvert Behavior Data
+            </div>
+
+            <div class="dataset-desc">
+                此資料集捕捉了外向與內向的關鍵指標，使其成為心理學家、資料科學家及研究社會行為、人格預測或資料前處理技術的研究者的重要資源。
+            </div>
+
+            <!--列點補充資料-->
+            <ul class="dataset-list">
+                <li>樣本數：2,900筆</li>
+                <li>特徵數：有8個變數欄位(5個類別型變數、3個數值型變數)</li>
+                <li>目標變數：外向/內向(外向有1,491筆，內向有1,209筆)</li>
+            </ul>
+
+            <!--資料集連結-->
+            <div class="dataset-link">
+                資料集來源：<a href="https://www.kaggle.com/datasets/rakeshkapilavai/extrovert-vs-introvert-behavior-data">https://www.kaggle.com/datasets/rakeshkapilavai/extrovert-vs-introvert-behavior-data                
+            </a>
+            </div>
+        </div>
+        <!--右側圖片-->
+        <div class="dataset-img">
+            <img src="dataset1.jpg" alt="Dataset 1">
+        </div>
+    </div>
+    
+    <!--黑色方框(乳癌 Breast Cancer Wisconsin Dataset)-->
+     <div class="dataset-box">
+        <!--左側文字-->
+        <div class="dataset-text">
+
+            <div class="dataset-title">
+                Breast Cancer Wisconsin Dataset
+            </div>
+
+            <div class="dataset-desc">
+                由美國威斯康星大學提供，並由W.H.Wolberg醫師等人整理，目的在通過分析乳腺細針穿刺(FNA)圖像中的細胞核特徵，來預測乳腺癌的惡性或良性。
+            </div>
+
+            <!--列點補充資料-->
+            <ul class="dataset-list">
+                <li>樣本數：569筆</li>
+                <li>特徵數：有30種數值型特徵</li>
+                <li>目標變數：腫瘤是否為惡性/良性(惡性有212筆，良性有357筆)</li>
+            </ul>
+
+            <!--資料集連結-->
+            <div class="dataset-link">
+                資料集來源：<a href="https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data">https://www.kaggle.com/datasets/uciml/breast-cancer-wisconsin-data                
+            </a>
+            </div>
+        </div>
+        <!--右側圖片-->
+        <div class="dataset-img">
+            <img src="dataset2.jpg" alt="Dataset 2">
+        </div>
+    </div>
+
+    <!--黑色方框(電離層資料集 Ionosphere)-->
+     <div class="dataset-box">
+        <!--左側文字-->
+        <div class="dataset-text">
+
+            <div class="dataset-title">
+                Ionosphere
+            </div>
+
+            <div class="dataset-desc">
+                由位於拉布拉多省鵝灣（Goose Bay）的一套系統收集。本系統由16個高頻天線組成的相控陣組成，總發射功率約6.4千瓦。目標是電離層中的自由電子，它們的訊號穿過了電離層。接收訊號使用自相關函數進行處理，函數的參數是脈衝時間和脈衝數。
+            </div>
+
+            <!--列點補充資料-->
+            <ul class="dataset-list">
+                <li>樣本數：351筆</li>
+                <li>特徵數：有2個二元旗標和32個連續變數</li>
+                <li>目標變數：檢視電離層結構不良/良好(不良有126筆，良好有255筆)</li>
+            </ul>
+
+            <!--資料集連結-->
+            <div class="dataset-link">
+                資料集來源：<a href="https://archive.ics.uci.edu/dataset/52/ionosphere">https://archive.ics.uci.edu/dataset/52/ionosphere                
+            </a>
+            </div>
+        </div>
+        <!--右側圖片-->
+        <div class="dataset-img">
+            <img src="dataset3.webp" alt="Dataset 3">
+        </div>
+    </div>
+
+    <!--黑色方框(聲納資料集 Sonar, mines vs. Rocks)-->
+     <div class="dataset-box">
+        <!--左側文字-->
+        <div class="dataset-text">
+
+            <div class="dataset-title">
+                Sonar, Mines VS. Rocks
+            </div>
+
+            <div class="dataset-desc">
+                由Terry Sejnowski (特里·塞諾夫斯基)貢獻給基準資料集。其資料集由國家太空中心的R. Paul Gorman(保羅·戈爾曼)合作開發。目的是使其能區分從金屬圓柱體反射的聲納信號和從大致圓柱形岩石反射的聲納信號。
+            </div>
+
+            <!--列點補充資料-->
+            <ul class="dataset-list">
+                <li>樣本數：208筆</li>
+                <li>特徵數：有60個數值型特徵(聲納波反射強度) 範圍為0.0到1.0</li>
+                <li>目標變數：判斷回波來自礦物/岩石(礦物有111筆，岩石有99筆)</li>
+            </ul>
+
+            <!--資料集連結-->
+            <div class="dataset-link">
+                資料集來源：<a href="https://archive.ics.uci.edu/dataset/151/connectionist+bench+sonar+mines+vs+rocks">https://archive.ics.uci.edu/dataset/151/connectionist+bench+sonar+mines+vs+rocks                
+            </a>
+            </div>
+        </div>
+        <!--右側圖片-->
+        <div class="dataset-img">
+            <img src="dataset4.jpg" alt="Dataset 4">
+        </div>
+    </div>
+    
+    <!--黑色方框(美國人口普查收入 Adult Income Dataset)-->
+     <div class="dataset-box">
+        <!--左側文字-->
+        <div class="dataset-text">
+
+            <div class="dataset-title">
+                Adult Income Dataset
+            </div>
+
+            <div class="dataset-desc">
+                由Ronny Kohavi與Barry Becker從1994年人口普查局資料庫中擷取。根據以下條件擷取出一組相當乾淨的紀錄：（（AAGE>16） & （AGI>100） & （AFNLWGT>1） & （HRSWK>0））。目的是判斷一個人年收入是否超過5萬美元。
+            </div>
+
+            <!--列點補充資料-->
+            <ul class="dataset-list">
+                <li>樣本數：48,842筆</li>
+                <li>特徵數：有14個特徵欄位(6個數值型、8個類別型)</li>
+                <li>目標變數：預測個人的年收入是否超過50,000美元(約76% <=50K，僅24%為 >50K)</li>
+            </ul>
+
+            <!--資料集連結-->
+            <div class="dataset-link">
+                資料集來源：<a href="https://www.archive.ics.uci.edu/dataset/2/adult">https://www.archive.ics.uci.edu/dataset/2/adult                
+            </a>
+            </div>
+        </div>
+        <!--右側圖片-->
+        <div class="dataset-img">
+            <img src="dataset5.jpg" alt="Dataset 5">
+        </div>
+    </div>
+
+    <!--黑色方框(德國信貸數據集 German Credit Dataset)-->
+     <div class="dataset-box">
+        <!--左側文字-->
+        <div class="dataset-text">
+
+            <div class="dataset-title">
+                German Credit Dataset
+            </div>
+
+            <div class="dataset-desc">
+                原始資料集由霍夫曼教授提供，此資料集根據多組屬性將人群分類為信用風險良好或信用風險不良。
+            </div>
+
+            <!--列點補充資料-->
+            <ul class="dataset-list">
+                <li>樣本數：1,000筆</li>
+                <li>特徵數：有20個特徵欄位(7個數值型、13個類別型)</li>
+                <li>目標變數：判斷該客戶是否為好/壞客戶(好客戶有700筆，壞客戶有300筆)</li>
+            </ul>
+
+            <!--資料集連結-->
+            <div class="dataset-link">
+                資料集來源：<a href="https://www.archive.ics.uci.edu/dataset/2/adult">https://www.archive.ics.uci.edu/dataset/2/adult                
+            </a>
+            </div>
+        </div>
+        <!--右側圖片-->
+        <div class="dataset-img">
+            <img src="dataset6.webp" alt="Dataset 6" class="img-large">
+        </div>
+    </div>
+
+    <!--黑色方框(水質 water quality)-->
+     <div class="dataset-box">
+        <!--左側文字-->
+        <div class="dataset-text">
+
+            <div class="dataset-title">
+                Water Quality
+            </div>
+
+            <div class="dataset-desc">
+                主要用於評估水體品質，並判斷水是否符合安全或飲用標準。
+            </div>
+
+            <!--列點補充資料-->
+            <ul class="dataset-list">
+                <li>樣本數：3,276筆</li>
+                <li>特徵數：有10個數值型特徵</li>
+                <li>目標變數：判斷水是否適合人類飲用(不可飲用有1,998筆，可飲用有1,278筆)</li>
+            </ul>
+
+            <!--資料集連結-->
+            <div class="dataset-link">
+                資料集來源：<a href="https://www.kaggle.com/datasets/adityakadiwal/water-potability">https://www.kaggle.com/datasets/adityakadiwal/water-potability                
+            </a>
+            </div>
+        </div>
+        <!--右側圖片-->
+        <div class="dataset-img">
+            <img src="dataset7.webp" alt="Dataset 7">
+        </div>
+    </div>
+    <!--黑色方框(水質 Pumpkin Seeds Dataset)-->
+     <div class="dataset-box">
+        <!--左側文字-->
+        <div class="dataset-text">
+
+            <div class="dataset-title">
+                Pumpkin Seeds Dataset
+            </div>
+
+            <div class="dataset-desc">
+                透過電腦視覺技術獲取的南瓜子形態學數據，用於自動化品種辨識研究。
+            </div>
+
+            <!--列點補充資料-->
+            <ul class="dataset-list">
+                <li>樣本數：2,500筆資料</li>
+                <li>特徵數：總共有12個，皆為連續型變數</li>
+                <li>目標變數：判斷南瓜子品種(Çerçevelik有1,300筆，Ürgüp Sivrisi有1,200筆)</li>
+            </ul>
+
+            <!--資料集連結-->
+            <div class="dataset-link">
+                資料集來源：<a href="https://www.kaggle.com/datasets/muratkokludataset/pumpkin-seeds-dataset">https://www.kaggle.com/datasets/muratkokludataset/pumpkin-seeds-dataset               
+            </a>
+            </div>
+        </div>
+        <!--右側圖片-->
+        <div class="dataset-img">
+            <img src="dataset8.webp" alt="Dataset 8">
+        </div>
+    </div>
+
+
+
+</main>
+
+
+
+    
+</body>
+</html>
