@@ -1,0 +1,192 @@
+.hero {
+  height: 70vh;   /* 不用滿版，視覺較穩 */
+  background: url("封面圖.webp") center/cover no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero h1 {
+  color: black;
+  font-size: 48px;
+  letter-spacing: 2px;
+}
+
+.intro-section {
+  padding: 80px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.intro-box {
+  border: 2px solid #333;   /* 空心方框 */
+  padding: 30px 40px;
+  width: 88%;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.intro-title {
+  font-size: 24px;     /* 比段落大 */
+  font-weight: bold;  /* 粗體 */
+  margin-bottom: 15px;
+}
+
+.dataset-intro {
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 40px 0 12px;
+}
+
+.dataset-hero {
+  height: 70vh;
+  background: url("封面圖.webp") center/cover no-repeat;
+}
+
+/* 新增的（黑框） */
+.dataset-box {
+  width: 80%;
+  margin: 0 auto 60px;
+  border: 3px solid #000;   /* 黑色邊框 */
+  background-color: transparent;
+  padding: 32px;
+  display: flex;
+  gap: 32px;
+}
+
+
+/* 左側文字區 */
+.dataset-text {
+  flex: 2;
+  min-width: 0;
+  color:black;
+  display: flex;
+  flex-direction: column;  
+}
+
+/* 資料集標題（粗體、大字） */
+.dataset-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 14px;
+  white-space: nowrap; /* 文字不換行 */
+  overflow: visible;   /* 超出黑框也顯示 */
+  text-overflow: clip; /* 不顯示省略號 */
+}
+
+/* 資料集介紹文字 */
+.dataset-desc {
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 0px;
+}
+
+/* 列點補充資料 */
+.dataset-list {
+  padding-left: 18px;
+  margin-bottom: 16px;
+}
+
+.dataset-list li {
+  font-size: 13px;
+  margin-bottom: 0px;
+}
+
+/* 資料集連結 */
+.dataset-link {
+  font-size: 13px;
+  margin-top: 3px;
+}
+
+.dataset-link a {
+  color: #1a4cff;
+  text-decoration: underline;
+}
+
+/* ===============================
+   右側圖片
+================================ */
+.dataset-img {
+  flex: 0 0 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dataset-img img {
+  max-width: 100%;
+  max-height: 125px;
+  border-radius: 6px;
+  background-color: #fff;
+  padding: 6px;
+}
+
+/* 只調整dataset6 */
+.dataset-img img.img-large {
+  max-height: 160px;   /* 比原本 110px 大 */
+}
+
+
+.process-container {
+  display: flex;
+  justify-content: center;
+  margin: 60px 0;
+}
+
+.process-box {
+  width: 80%;
+  border: 3px solid #000;
+  padding: 40px;
+}
+
+.process-step {
+  margin-bottom: 40px;
+}
+
+.step-title {
+  font-size: 22px;      /* 比內文大 */
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.step-desc {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+.note-row {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.note-box {
+  background-color: #f3e6cf;  /* 米色 */
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-size: 14px;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.top-nav{
+    position: absolute;
+    top: 24px;
+    right: 32px;
+    display: flex;
+    gap: 24px;
+    z-index: 10;
+}
+.top-nav a {
+    color: #000;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 400;
+}
+.top-nav a:hover{
+    text-decoration: underline;
+}
